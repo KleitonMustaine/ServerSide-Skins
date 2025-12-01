@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Implementation-Title: Skinmod
+Implementation-Version: 1.0
+Specification-Vendor: examplemodsareus
+Specification-Title: examplemod
+Implementation-Timestamp: 2025-12-01T19:01:14-0300
+Specification-Version: 1
+Implementation-Vendor: examplemodsareus
+
